@@ -1,0 +1,5 @@
+google-cloud-discoveryengine>=0.13.0
+beir>=2.0.0
+pytrec_eval>=0.5
+pandas>=2.0.0
+tenacity>=8.2.0

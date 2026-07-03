@@ -1,0 +1,14 @@
+# Downloaded BEIR datasets
+datasets/
+
+# Evaluation output
+results/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Claude Code local settings
+.claude/
